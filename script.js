@@ -13,9 +13,14 @@ const form = document.getElementById("assignment-form");
 const input = document.getElementById("assignment-input");
 const list = document.getElementById("assignment-list");
 
-let assignments = [];
+// Load previously saved assignments
+let assignments =
+    JSON.parse(localStorage.getItem("assignments")) || [];
 
 function updateAssignments() {
+    // Save assignments whenever they change
+    localStorage.setItem("assignments", JSON.stringify(assignments));
+
     list.innerHTML = "";
 
     if (assignments.length === 0) {
