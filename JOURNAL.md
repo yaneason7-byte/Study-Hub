@@ -4,4 +4,4 @@ Languages: CSS, JavaScript, HTML
 Tools: VScode, GitHub forums and pages, HackaTime.        
 Progress: https://yaneason7-byte.github.io/Study-Hub/
 Repository: https://github.com/yaneason7-byte/Study-Hub
-Assistance (new coder in the making) and credits: SimpleSuperDev(YT), Open AI- Debugging notational errors and creating the blank website. yaneason7-byte on github : Formatting and coding dashboards. 
+Assistance (new coder in the making) and credits: SimpleSuperDev(YT)/Learning resource, Open AI- Debugging notational errors and creating the blank website. yaneason7-byte on github : Formatting and coding dashboards. 
